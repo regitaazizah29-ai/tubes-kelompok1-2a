@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         User::create([
-            'name' => 'Panti Asuhan Kasih Bunda',
+            'name' => 'Siti Aminah (Pengurus Panti)',
             'email' => 'panti@foodsave.id',
             'password' => 'password',
             'role' => 'recipient',
@@ -35,8 +35,10 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             MerchantSeeder::class,
+            RecipientSeeder::class,
             FoodSurplusSeeder::class,
             ClaimSeeder::class,
+            DistributionSeeder::class,
         ]);
     }
 }
